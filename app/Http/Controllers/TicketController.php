@@ -60,7 +60,7 @@ class TicketController extends Controller
 
         $ticket->update(['status' => $validated['status']]);
 
-        return redirect()->route('show', $ticket)
+        return redirect()->route('tickets.show', $ticket)
             ->with('success', 'Statut mis à jour.');
     }
 }
